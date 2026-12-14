@@ -17,7 +17,7 @@ public final class ModEntities {
 
     public static final RegistryObject<EntityType<GiantChicken>> GIANT_CHICKEN =
             ENTITIES.register("giant_chicken",
-                    () -> EntityType.Builder.of(GiantChicken::new, MobCategory.MONSTER)
+                    () -> EntityType.Builder.<GiantChicken>of(GiantChicken::new, MobCategory.MONSTER)
                             .sized(1.8F, 2.4F)
                             .clientTrackingRange(10)
                             .build("giant_chicken"));
