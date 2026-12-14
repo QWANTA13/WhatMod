@@ -43,7 +43,7 @@ public class WhatCommands {
                                             ctx.getSource().sendSuccess(
                                                     () -> Component.literal("Рядом аномалий нет"), false);
                                         } else {
-                                            int d = (int) Math.sqrt(n.center.distToCenterSqr(p.blockPosition()));
+                                            int d = (int) Math.sqrt(n.center.distSqr(p.blockPosition()));
                                             ctx.getSource().sendSuccess(
                                                     () -> Component.literal(
                                                             n.type.displayName() + " ~" + d + "м, ещё "
