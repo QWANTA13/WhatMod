@@ -28,7 +28,7 @@ public class GlitchCompassItem extends Item {
                 serverPlayer.displayClientMessage(
                         Component.translatable("message.whatmod.compass_none"), true);
             } else {
-                int dist = (int) Math.sqrt(nearest.center.distToCenterSqr(serverPlayer.blockPosition()));
+                int dist = (int) Math.sqrt(nearest.center.distSqr(serverPlayer.blockPosition()));
                 serverPlayer.displayClientMessage(
                         Component.translatable("message.whatmod.compass_found",
                                 nearest.type.displayName(), dist), true);
