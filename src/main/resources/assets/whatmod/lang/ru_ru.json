@@ -1,0 +1,11 @@
+{
+  "item.whatmod.glitch_shard": "Осколок сбоя",
+  "item.whatmod.glitch_compass": "Компас сбоя",
+  "itemGroup.whatmod": "WHAT?!",
+  "entity.whatmod.giant_chicken": "Гигатник",
+  "tooltip.whatmod.glitch_shard": "Обломок сломанной реальности",
+  "tooltip.whatmod.glitch_compass": "ПКМ — ближайшая аномалия",
+  "message.whatmod.anomaly_start": "§5WHAT?! §f%s",
+  "message.whatmod.compass_none": "Аномалий рядом не чувствуется",
+  "message.whatmod.compass_found": "%s — примерно %s м"
+}

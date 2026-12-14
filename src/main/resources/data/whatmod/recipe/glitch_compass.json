@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "S": { "item": "whatmod:glitch_shard" },
+    "C": { "item": "minecraft:compass" }
+  },
+  "result": {
+    "id": "whatmod:glitch_compass",
+    "count": 1
+  }
+}

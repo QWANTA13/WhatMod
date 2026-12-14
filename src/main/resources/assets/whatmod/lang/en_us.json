@@ -1,0 +1,11 @@
+{
+  "item.whatmod.glitch_shard": "Glitch Shard",
+  "item.whatmod.glitch_compass": "Glitch Compass",
+  "itemGroup.whatmod": "WHAT?!",
+  "entity.whatmod.giant_chicken": "Giant Chicken",
+  "tooltip.whatmod.glitch_shard": "A fragment of broken reality",
+  "tooltip.whatmod.glitch_compass": "Right-click: nearest anomaly",
+  "message.whatmod.anomaly_start": "§5WHAT?! §f%s",
+  "message.whatmod.compass_none": "No anomalies nearby",
+  "message.whatmod.compass_found": "%s — about %s m"
+}
