@@ -37,7 +37,7 @@ public final class AnomalyManager {
             if (!a.dimension.equals(level.dimension())) {
                 continue;
             }
-            double d = a.center.distToCenterSqr(pos);
+            double d = a.center.distSqr(pos);
             if (d < bestDist) {
                 bestDist = d;
                 best = a;
