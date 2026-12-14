@@ -108,11 +108,12 @@ public class AnomalyScheduler {
         }
 
         if (type == AnomalyType.GIANT_CHICKEN) {
-            GiantChicken chicken = new GiantChicken(level);
-            chicken.moveTo(center.getX() + 0.5, center.getY() + 1, center.getZ() + 0.5,
-                    RANDOM.nextFloat() * 360F, 0);
-            level.addFreshEntity(chicken);
-        }
+            GiantChicken chicken = ModEntities.GIANT_CHICKEN.get().create(level);
+            if (chicken != null) {
+                chicken.moveTo(center.getX() + 0.5, center.getY() + 1, center.getZ() + 0.5,
+                        RANDOM.nextFloat() * 360F, 0);
+                level.addFreshEntity(chicken);
+            }
     }
 }
 
