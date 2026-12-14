@@ -23,9 +23,8 @@ import ru.whatmod.registry.ModEntities;
 
 public class GiantChicken extends Monster {
 
-    public GiantChicken(EntityType<? extends Monster> type, Level level) {
+    public GiantChicken(EntityType<? extends GiantChicken> type, Level level) {
         super(type, level);
-        this.setHealth(40.0F);
     }
 
     public GiantChicken(Level level) {
